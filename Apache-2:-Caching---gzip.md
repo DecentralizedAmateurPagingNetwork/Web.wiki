@@ -1,4 +1,4 @@
-Einrichtung von Caching und gzip-Komprimierung auf einem Apache2-Webserver.
+Einrichtung von Caching und gzip-Komprimierung auf einem Apache 2 Webserver.
 
 ## Caching
 
