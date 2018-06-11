@@ -5,6 +5,7 @@
   * [Updating](https://github.com/DecentralizedAmateurPagingNetwork/Web#installation)
 * **Development**
   * [Release Verfahren](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Release-Verfahren)
+  * [Translation](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Translation)
 * **Other**
   * Apache 2
     * [Caching & gzip](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Apache-2:-Caching-&-gzip)
