@@ -1,1 +1,1 @@
-Welcome to the DecentralizedAmateurPagingNetwork/Web wiki!
+Welcome to the DAPNET Web wiki!
