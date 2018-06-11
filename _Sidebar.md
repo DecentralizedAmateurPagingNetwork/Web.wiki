@@ -1,6 +1,7 @@
 # Content
 * **Installation**
   * [Installation](https://github.com/DecentralizedAmateurPagingNetwork/Web#installation)
+    * [Deployment into subdirectory](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Deployment-into-subdirectory)
   * [Updating](https://github.com/DecentralizedAmateurPagingNetwork/Web#installation)
 * **Development**
   * [Release Verfahren](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Release-Verfahren)
