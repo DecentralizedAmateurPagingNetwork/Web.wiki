@@ -7,3 +7,4 @@
 * **Other**
   * Apache 2
     * [Caching & gzip](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Apache-2:-Caching-&-gzip)
+    * [Reverse Proxy](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Apache-2:-Reverse-Proxy)
