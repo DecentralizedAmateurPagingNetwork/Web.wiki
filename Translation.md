@@ -1,0 +1,2 @@
+You are welcome to contribute translations to this project using [this link](https://poeditor.com/join/project/a4fVmB7IPr).
+We try to sync those strings with the GitHub repository as often as possible.
