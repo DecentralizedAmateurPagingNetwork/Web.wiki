@@ -1,0 +1,1 @@
+Quick Access: [Web](https://github.com/DecentralizedAmateurPagingNetwork/Web) | [Core](https://github.com/DecentralizedAmateurPagingNetwork/Core) | [App](https://github.com/DecentralizedAmateurPagingNetwork/DAPNETApp)
