@@ -4,6 +4,7 @@
     * [Deployment into subdirectory](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Deployment-into-subdirectory)
   * [Updating](https://github.com/DecentralizedAmateurPagingNetwork/Web#installation)
 * **Development**
+  * [Directories](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Directories)
   * [Release Verfahren](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Release-Verfahren)
   * [Translation](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Translation)
 * **Other**
