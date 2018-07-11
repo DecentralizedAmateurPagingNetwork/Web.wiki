@@ -1,8 +1,9 @@
 # Content
 * **Installation**
-  * [Installation](https://github.com/DecentralizedAmateurPagingNetwork/Web#installation)
-    * [Deployment into subdirectory](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Deployment-into-subdirectory)
-  * [Updating](https://github.com/DecentralizedAmateurPagingNetwork/Web#installation)
+  * [Docker](https://github.com/DecentralizedAmateurPagingNetwork/Web#setup-using-docker)
+  * [Manually](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Manual-Installation)
+    * [Updating](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Manual-Upgrade)
+  * [Deployment into subdirectory](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Deployment-into-subdirectory)
 * **Development**
   * [Directories](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Directories)
   * [Release Verfahren](https://github.com/DecentralizedAmateurPagingNetwork/Web/wiki/Release-Verfahren)
